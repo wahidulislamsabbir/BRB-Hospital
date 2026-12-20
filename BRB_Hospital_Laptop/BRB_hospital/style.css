@@ -333,9 +333,15 @@
 }
 
 .copyright {
+    width: 1050px;
     color: #bbced6;
-    font-size: 13px;
+    font-size: 12px;
 }
+
+/* .copyright p strong{
+    font-weight: 800;
+    color: rgba(255, 255, 255, 0.705);
+} */
 
 .social-links {
     display: flex;
