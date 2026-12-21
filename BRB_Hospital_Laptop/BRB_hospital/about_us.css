@@ -1,0 +1,11 @@
+.about_us_banner{
+    height: 300px;
+    background-image: url(BRB_images/about-us.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.about_us_box p{
+    font-size: 15px;
+    text-align: justify;
+    color: #536d7c;
+}
