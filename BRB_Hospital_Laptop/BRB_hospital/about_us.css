@@ -9,3 +9,13 @@
     text-align: justify;
     color: #536d7c;
 }
+
+
+/* book appoinment html start  */
+
+.book_appoinment-banner{
+    width: 100%;
+    height: 300px;
+   background: linear-gradient(90deg, #097BD5, #83A2BB);
+}
+/* book appoinment html end */
