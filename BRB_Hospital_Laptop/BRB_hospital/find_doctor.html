@@ -148,7 +148,9 @@
                 <form class="d-flex ml">
                     <button type="button" class="btn btn-danger"
                         style="margin-right: 5px; width: 130px; background-color:#8E1C29; font-size: 13px;"><i
-                            class="fa-solid fa-magnifying-glass fa-xs"></i> Find Doctor</button>
+                            class="fa-solid fa-magnifying-glass fa-xs"></i><a
+                            style="text-decoration: none; color: white;" href="find_doctor.html"> Find
+                            Doctor</a></button>
                     <button type="button" class="btn btn-primary"
                         style="margin-right: 5px; width: 145px; background-color:#00A99D; font-size: 13px;"><i
                             class="fa-regular fa-file-lines fa-xs"></i> Online Report</button>
@@ -201,7 +203,7 @@
             </div>
 
             <div class="find_doctor_box "
-                style="margin: 20px 0px; display: flex; align-items: center; gap: 20px; border: 1px solid #ccc; padding: 10px; border-radius: 10px;">
+                style="margin: 10px 0 0 100px; display: flex; align-items: center; gap: 20px; padding: 10px; border-radius: 10px;">
 
                 <div class="find_a_doctor_search">
                     <span
@@ -221,7 +223,43 @@
         </div>
     </section>
 
-<!-- doctors cards start -->
+
+    <section style="margin: 10px 0px;">
+        <div class="container">
+            <div class="parent"
+                style="display: flex; gap: 20px; justify-content: center; align-items: center; flex-wrap: wrap;  padding: 30px; border-radius: 10px;">
+                <div class="Departments" style="margin: 20px 0 0 0; padding: 10px; border-radius: 10px;">
+                    <label style="margin-right: 10px; font-size: 20px; font-weight: 700; color: #073b56;"
+                        for="">Departments</label>
+                    <select style="padding: 5px; border-radius: 5px; border: 1px solid #ccc;">
+                        <option>-- Select Department --</option>
+                        <option>Cardiology</option>
+                        <option>Neurology</option>
+
+                        <!-- Add more departments as needed -->
+                    </select>
+                </div>
+
+                <div class="doctor_name_search" style="margin-top: 20px; padding: 10px; border-radius: 10px;">
+                    <label style="margin-right: 10px; font-size: 20px; font-weight: 700; color: #073b56;" for="">Doctor
+                        Name</label>
+                    <input type="text" id="doctor_name" name="doctor_name" placeholder="Enter Doctor Name"
+                        style="padding: 5px; border-radius: 5px; border: 1px solid #ccc;">
+                </div>
+
+                <div class="search_button" style="margin-top: 20px;">
+                    <button type="button" class="btn btn-primary"
+                        style="background-color:#00A99D; border-radius: 5px; font-size: 13px;"><i
+                            class="fa-solid fa-magnifying-glass fa-xs"></i> Search</button>
+                    <button type="button" class="btn btn-primary"
+                        style="background-color:#00A99D; border-radius: 5px; font-size: 13px;"><i
+                            class="fa-solid fa-magnifying-glass fa-xs"></i> Submit</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- doctors cards start -->
 
     <!-- <div class="container">
 
@@ -247,9 +285,9 @@
             
         </div>
     </div> -->
-    
+
     <!-- doctors cards end -->
-    
+
 
 
 
